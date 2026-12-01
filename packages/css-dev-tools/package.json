@@ -3,7 +3,7 @@
   "version": "1.75.0",
   "dependencies": {
     "@csstools/postcss-sass": "^5.1.1",
-    "@fullhuman/postcss-purgecss": "^6.0.0",
+    "@fullhuman/postcss-purgecss": "^9.1.0",
     "@mozaic-ds/configuration-manager": "^1.54.0",
     "@mozaic-ds/postcss-media-queries-packer-on-demand": "^1.75.0",
     "@mozaic-ds/postcss-prepend": "^1.75.0",
